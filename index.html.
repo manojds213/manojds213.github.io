@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manoj D S | Digital Marketing</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px; color: #222; line-height: 1.55; }
+    header { text-align: center; border-bottom: 2px solid #333; padding-bottom: 12px; margin-bottom: 8px; }
+    h1 { margin: 0; font-size: 2em; letter-spacing: 1px; }
+    h2 { font-size: 1.15em; border-bottom: 1px solid #999; padding-bottom: 4px; margin-top: 28px; text-transform: uppercase; }
+    h3 { margin: 12px 0 2px; font-size: 1em; }
+    .meta { color: #555; font-size: 0.95em; margin: 2px 0 0; }
+    ul { margin: 4px 0 0 20px; padding: 0; }
+    li { margin-bottom: 3px; }
+    a { color: #0563c1; }
+    footer { text-align: center; color: #777; font-size: 0.9em; margin-top: 32px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MANOJ D S</h1>
+  <p class="meta">Digital Marketing | B2B Lead Generation | SEO | Marketing Analytics</p>
+  <p class="meta">Mysuru, Karnataka, India | +91 70192 16319 | <a href="mailto:manojds215@gmail.com">manojds215@gmail.com</a></p>
+  <p class="meta">
+    <a href="https://linkedin.com/in/manoj-ds-1a6405312">LinkedIn</a> |
+    <a href="https://github.com/manojds213">GitHub</a>
+  </p>
+</header>
+
+<section id="summary">
+  <h2>Professional Summary</h2>
+  <p>MBA (Digital Marketing) student and B.Com graduate (CGPA 9.1/10) with hands-on experience in SEO, Google Ads, Meta Ads, B2B lead generation and GA4 reporting. Led media and event coverage for college and national-level events, and coordinated across internal teams and delivery. Uses generative AI tools for research, content and design, with international exposure from a student mobility programme in Malaysia. Seeking an entry-level digital marketing or B2B demand generation role.</p>
+</section>
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+  <h3>Digital Marketing Intern, SkillFied Mentor <span class="meta">| Aug 2026 – Oct 2026</span></h3>
+  <ul>
+    <li>Completed a two-month digital marketing internship, delivering assigned tasks consistently and within deadlines.</li>
+  </ul>
+  <h3>Business Operations Associate, SMS Group of Industries, Arkalgud <span class="meta">| Jun 2025 – Oct 2025</span></h3>
+  <ul>
+    <li>Supported customer coordination, product understanding, business development and delivery coordination across stone crushing, hollow bricks, MS pipes and roofing sheets.</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <h3>Digital Marketing Strategy &amp; Growth, SMS Group of Industries <span class="meta">| In progress</span></h3>
+  <ul>
+    <li>Managing digital marketing for a five-division manufacturing group: Google Business Profile, SEO, website strategy, social media and content planning, Google Ads, Meta Ads, B2B lead generation and GA4 analytics.</li>
+  </ul>
+  <h3>SDG 15 (Life on Land) Empirical Study: Gen Z Perspectives, Mysuru Zoo</h3>
+  <ul>
+    <li>Empirical study of Gen Z perspectives on Life on Land, referencing Mysuru Zoo.</li>
+  </ul>
+  <h3>Changing Entertainment Consumption Patterns</h3>
+  <ul>
+    <li>Business Research Methods group project on entertainment consumption among young audiences.</li>
+  </ul>
+</section>
+
+<section id="leadership">
+  <h2>Leadership &amp; Event Management</h2>
+  <ul>
+    <li>Best Digital Marketing Manager, Mannovex 2026 (national management fest, JSS CMS): point of contact and head of the complete media team.</li>
+    <li>Led media teams for event coverage and post-event content at PUC (College President), B.Com (Marketing Event Head) and MBA (Digital Marketing Team).</li>
+    <li>Placement Secretary &amp; Student Coordinator, JSS CMS: point of contact between students, faculty and the placement team.</li>
+  </ul>
+</section>
+
+<section id="international-exposure">
+  <h2>International Exposure</h2>
+  <ul>
+    <li>Completed the Malaysia Student Mobility Immersion Program 2026, MUST, Kota Damansara (18–30 Oct 2026); received the Best Student Award.</li>
+    <li>Completed the Future-Ready Supply Chains certification (ISCEA Malaysia).</li>
+    <li>Attended the International SCTECH Expo.</li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li><strong>Demand Generation &amp; Digital:</strong> B2B lead generation, SEO, Google Ads, Meta Ads, social media marketing, content marketing</li>
+    <li><strong>Events &amp; Coordination:</strong> event management, event coverage and post-event content, team leadership, cross-functional coordination</li>
+    <li><strong>Analytics:</strong> Google Analytics (GA4), Google Search Console, Semrush, performance reporting</li>
+    <li><strong>Tools &amp; AI:</strong> HubSpot, Canva, MS Excel, MS PowerPoint, ChatGPT, Gemini, generative AI for content and research, VN Video Editing</li>
+  </ul>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <ul>
+    <li>Google Analytics, Skillshop (Oct 2026)</li>
+    <li>Introduction to Generative AI, Google (Sep 2026)</li>
+    <li>AI-Powered Shopping Ads, Skillshop (Aug 2026)</li>
+    <li>Digital Marketing Certificate, Reliance Foundation Skilling Academy (Aug 2026)</li>
+    <li>AI Enabled Marketing in Action, Digital 360 (Oct–Nov 2026)</li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <h3>MBA, Digital Marketing <span class="meta">| JSS Centre for Management Studies, Mysuru | Nov 2025 – Aug 2027</span></h3>
+  <h3>B.Com <span class="meta">| University of Mysore, CGPA 9.1/10 | Nov 2023 – May 2025</span></h3>
+  <p>Pre-University (12th): 88% | 10th Standard: 78%</p>
+</section>
+
+<section id="interests">
+  <h2>Interests</h2>
+  <p>Kannada cinema and industry analysis, rural entrepreneurship, fitness.</p>
+</section>
+
+<footer>
+  <p>Manoj D S | Mysuru, Karnataka | <a href="mailto:manojds215@gmail.com">manojds215@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
