@@ -5,116 +5,255 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Manoj D S | Digital Marketing</title>
   <style>
-    body { font-family: Arial, Helvetica, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px; color: #222; line-height: 1.55; }
-    header { text-align: center; border-bottom: 2px solid #333; padding-bottom: 12px; margin-bottom: 8px; }
-    h1 { margin: 0; font-size: 2em; letter-spacing: 1px; }
-    h2 { font-size: 1.15em; border-bottom: 1px solid #999; padding-bottom: 4px; margin-top: 28px; text-transform: uppercase; }
-    h3 { margin: 12px 0 2px; font-size: 1em; }
-    .meta { color: #555; font-size: 0.95em; margin: 2px 0 0; }
-    ul { margin: 4px 0 0 20px; padding: 0; }
-    li { margin-bottom: 3px; }
-    a { color: #0563c1; }
-    footer { text-align: center; color: #777; font-size: 0.9em; margin-top: 32px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Segoe UI", Arial, Helvetica, sans-serif; background: #0f1419; color: #e6edf3; line-height: 1.6; }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navigation */
+    nav { position: sticky; top: 0; background: rgba(15,20,25,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid #22303c; z-index: 10; }
+    nav .container { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+    nav .logo { font-weight: 700; color: #e6edf3; letter-spacing: 1px; }
+    nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: #9fb0c0; font-size: 0.92em; }
+    nav a:hover { color: #e6edf3; text-decoration: none; }
+
+    /* Hero */
+    .hero { padding: 90px 0 70px; background: radial-gradient(circle at top right, #1f3a5f 0%, #0f1419 60%); }
+    .hero .tag { display: inline-block; background: #1b2b3c; color: #7ee787; padding: 4px 12px; border-radius: 999px; font-size: 0.85em; margin-bottom: 18px; }
+    .hero h1 { font-size: 3em; line-height: 1.15; margin-bottom: 14px; }
+    .hero h1 span { color: #58a6ff; }
+    .hero p { color: #9fb0c0; max-width: 620px; font-size: 1.08em; margin-bottom: 26px; }
+    .btn { display: inline-block; padding: 11px 22px; border-radius: 8px; font-weight: 600; margin-right: 10px; margin-bottom: 10px; }
+    .btn-primary { background: #58a6ff; color: #0f1419; }
+    .btn-primary:hover { background: #79b8ff; text-decoration: none; }
+    .btn-outline { border: 1px solid #30465c; color: #e6edf3; }
+    .btn-outline:hover { border-color: #58a6ff; text-decoration: none; }
+
+    /* Sections */
+    section { padding: 70px 0; border-top: 1px solid #22303c; }
+    .section-label { color: #58a6ff; font-size: 0.85em; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; }
+    h2 { font-size: 2em; margin-bottom: 24px; }
+    .about p { color: #b6c2cf; max-width: 760px; font-size: 1.05em; }
+
+    /* Cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: #161d26; border: 1px solid #22303c; border-radius: 12px; padding: 22px; transition: border-color 0.2s, transform 0.2s; }
+    .card:hover { border-color: #58a6ff; transform: translateY(-3px); }
+    .card .badge { display: inline-block; font-size: 0.78em; color: #7ee787; background: #13251a; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+    .card h3 { font-size: 1.1em; margin-bottom: 8px; }
+    .card p, .card li { color: #9fb0c0; font-size: 0.95em; }
+    .card ul { margin-left: 18px; }
+
+    /* Skills */
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip { background: #161d26; border: 1px solid #22303c; padding: 8px 14px; border-radius: 999px; font-size: 0.92em; color: #c9d4df; }
+
+    /* Timeline-free list for certifications */
+    .cert-list { list-style: none; }
+    .cert-list li { padding: 12px 0; border-bottom: 1px solid #22303c; color: #c9d4df; }
+    .cert-list li:last-child { border-bottom: none; }
+
+    /* Contact */
+    .contact { text-align: center; }
+    .contact p { color: #9fb0c0; margin-bottom: 20px; }
+
+    footer { text-align: center; color: #6e7d8c; font-size: 0.9em; padding: 28px 0; border-top: 1px solid #22303c; }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 2.1em; }
+      nav ul { gap: 14px; }
+      h2 { font-size: 1.6em; }
+    }
   </style>
 </head>
 <body>
 
-<header>
-  <h1>MANOJ D S</h1>
-  <p class="meta">Digital Marketing | B2B Lead Generation | SEO | Marketing Analytics</p>
-  <p class="meta">Mysuru, Karnataka, India | +91 70192 16319 | <a href="mailto:manojds215@gmail.com">manojds215@gmail.com</a></p>
-  <p class="meta">
-    <a href="https://linkedin.com/in/manoj-ds-1a6405312">LinkedIn</a> |
-    <a href="https://github.com/manojds213">GitHub</a>
-  </p>
+<nav>
+  <div class="container">
+    <div class="logo">MANOJ D S</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#international">International</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <span class="tag">Open to entry-level roles</span>
+    <h1>Hi, I'm <span>Manoj D S</span>.<br>I build digital growth for brands.</h1>
+    <p>MBA (Digital Marketing) student with hands-on work in SEO, Google Ads, Meta Ads and B2B lead generation, plus leadership in national-level and campus events.</p>
+    <a class="btn btn-primary" href="#work">View my work</a>
+    <a class="btn btn-outline" href="#contact">Get in touch</a>
+  </div>
 </header>
 
-<section id="summary">
-  <h2>Professional Summary</h2>
-  <p>MBA (Digital Marketing) student and B.Com graduate (CGPA 9.1/10) with hands-on experience in SEO, Google Ads, Meta Ads, B2B lead generation and GA4 reporting. Led media and event coverage for college and national-level events, and coordinated across internal teams and delivery. Uses generative AI tools for research, content and design, with international exposure from a student mobility programme in Malaysia. Seeking an entry-level digital marketing or B2B demand generation role.</p>
+<section id="about">
+  <div class="container about">
+    <p class="section-label">About</p>
+    <h2>Background</h2>
+    <p>MBA (Digital Marketing) student and B.Com graduate with a CGPA of 9.1/10. I work on digital marketing for a five-division manufacturing group, use generative AI tools for research, content and design, and lead media teams for college and national-level events.</p>
+  </div>
 </section>
 
-<section id="experience">
-  <h2>Professional Experience</h2>
-  <h3>Digital Marketing Intern, SkillFied Mentor <span class="meta">| Aug 2026 – Oct 2026</span></h3>
-  <ul>
-    <li>Completed a two-month digital marketing internship, delivering assigned tasks consistently and within deadlines.</li>
-  </ul>
-  <h3>Business Operations Associate, SMS Group of Industries, Arkalgud <span class="meta">| Jun 2025 – Oct 2025</span></h3>
-  <ul>
-    <li>Supported customer coordination, product understanding, business development and delivery coordination across stone crushing, hollow bricks, MS pipes and roofing sheets.</li>
-  </ul>
-</section>
-
-<section id="projects">
-  <h2>Projects</h2>
-  <h3>Digital Marketing Strategy &amp; Growth, SMS Group of Industries <span class="meta">| In progress</span></h3>
-  <ul>
-    <li>Managing digital marketing for a five-division manufacturing group: Google Business Profile, SEO, website strategy, social media and content planning, Google Ads, Meta Ads, B2B lead generation and GA4 analytics.</li>
-  </ul>
-  <h3>SDG 15 (Life on Land) Empirical Study: Gen Z Perspectives, Mysuru Zoo</h3>
-  <ul>
-    <li>Empirical study of Gen Z perspectives on Life on Land, referencing Mysuru Zoo.</li>
-  </ul>
-  <h3>Changing Entertainment Consumption Patterns</h3>
-  <ul>
-    <li>Business Research Methods group project on entertainment consumption among young audiences.</li>
-  </ul>
+<section id="work">
+  <div class="container">
+    <p class="section-label">Work</p>
+    <h2>Experience & Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="badge">In progress</span>
+        <h3>Digital Marketing Strategy & Growth</h3>
+        <p>SMS Group of Industries, five divisions</p>
+        <ul>
+          <li>SEO and website strategy</li>
+          <li>Google Business Profile and social media</li>
+          <li>Google Ads, Meta Ads and B2B lead generation</li>
+          <li>GA4 analytics</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="badge">Aug – Oct 2026</span>
+        <h3>Digital Marketing Intern</h3>
+        <p>SkillFied Mentor</p>
+        <ul>
+          <li>Completed a two-month internship</li>
+          <li>Delivered assigned tasks within deadlines</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="badge">Jun – Oct 2025</span>
+        <h3>Business Operations Associate</h3>
+        <p>SMS Group of Industries, Arkalgud</p>
+        <ul>
+          <li>Customer coordination and business development</li>
+          <li>Delivery coordination across stone crushing, hollow bricks, MS pipes and roofing sheets</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="badge">Research</span>
+        <h3>SDG 15: Life on Land</h3>
+        <p>Empirical study of Gen Z perspectives, Mysuru Zoo</p>
+      </div>
+      <div class="card">
+        <span class="badge">Research</span>
+        <h3>Entertainment Consumption</h3>
+        <p>Group research on entertainment consumption among young audiences</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section id="leadership">
-  <h2>Leadership &amp; Event Management</h2>
-  <ul>
-    <li>Best Digital Marketing Manager, Mannovex 2026 (national management fest, JSS CMS): point of contact and head of the complete media team.</li>
-    <li>Led media teams for event coverage and post-event content at PUC (College President), B.Com (Marketing Event Head) and MBA (Digital Marketing Team).</li>
-    <li>Placement Secretary &amp; Student Coordinator, JSS CMS: point of contact between students, faculty and the placement team.</li>
-  </ul>
+  <div class="container">
+    <p class="section-label">Leadership & Awards</p>
+    <h2>Events & Recognition</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="badge">Award</span>
+        <h3>Best Digital Marketing Manager</h3>
+        <p>Mannovex 2026, national management fest organised by JSS CMS. Point of contact and head of the complete media team.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Leadership</span>
+        <h3>Media Team Lead</h3>
+        <p>Event coverage and post-event content at PUC (College President), B.Com (Marketing Event Head) and MBA (Digital Marketing Team).</p>
+      </div>
+      <div class="card">
+        <span class="badge">Leadership</span>
+        <h3>Placement Secretary & Student Coordinator</h3>
+        <p>JSS CMS. Point of contact between students, faculty and the placement team.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="international-exposure">
-  <h2>International Exposure</h2>
-  <ul>
-    <li>Completed the Malaysia Student Mobility Immersion Program 2026, MUST, Kota Damansara (18–30 Oct 2026); received the Best Student Award.</li>
-    <li>Completed the Future-Ready Supply Chains certification (ISCEA Malaysia).</li>
-    <li>Attended the International SCTECH Expo.</li>
-  </ul>
+<section id="international">
+  <div class="container">
+    <p class="section-label">International</p>
+    <h2>Global Exposure</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="badge">Best Student Award</span>
+        <h3>Malaysia Student Mobility Immersion Program 2026</h3>
+        <p>MUST, Kota Damansara, 18–30 Oct 2026</p>
+      </div>
+      <div class="card">
+        <span class="badge">Certification</span>
+        <h3>Future-Ready Supply Chains</h3>
+        <p>ISCEA Malaysia</p>
+      </div>
+      <div class="card">
+        <span class="badge">Attendance</span>
+        <h3>International SCTECH Expo</h3>
+        <p>Attended the expo</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section id="skills">
-  <h2>Skills</h2>
-  <ul>
-    <li><strong>Demand Generation &amp; Digital:</strong> B2B lead generation, SEO, Google Ads, Meta Ads, social media marketing, content marketing</li>
-    <li><strong>Events &amp; Coordination:</strong> event management, event coverage and post-event content, team leadership, cross-functional coordination</li>
-    <li><strong>Analytics:</strong> Google Analytics (GA4), Google Search Console, Semrush, performance reporting</li>
-    <li><strong>Tools &amp; AI:</strong> HubSpot, Canva, MS Excel, MS PowerPoint, ChatGPT, Gemini, generative AI for content and research, VN Video Editing</li>
-  </ul>
+  <div class="container">
+    <p class="section-label">Skills</p>
+    <h2>What I work with</h2>
+    <div class="chips">
+      <span class="chip">SEO</span>
+      <span class="chip">Google Ads</span>
+      <span class="chip">Meta Ads</span>
+      <span class="chip">B2B Lead Generation</span>
+      <span class="chip">Social Media Marketing</span>
+      <span class="chip">Content Marketing</span>
+      <span class="chip">GA4</span>
+      <span class="chip">Google Search Console</span>
+      <span class="chip">Semrush</span>
+      <span class="chip">HubSpot</span>
+      <span class="chip">Canva</span>
+      <span class="chip">MS Excel</span>
+      <span class="chip">MS PowerPoint</span>
+      <span class="chip">ChatGPT</span>
+      <span class="chip">Gemini</span>
+      <span class="chip">Generative AI</span>
+      <span class="chip">VN Video Editing</span>
+    </div>
+  </div>
 </section>
 
 <section id="certifications">
-  <h2>Certifications</h2>
-  <ul>
-    <li>Google Analytics, Skillshop (Oct 2026)</li>
-    <li>Introduction to Generative AI, Google (Sep 2026)</li>
-    <li>AI-Powered Shopping Ads, Skillshop (Aug 2026)</li>
-    <li>Digital Marketing Certificate, Reliance Foundation Skilling Academy (Aug 2026)</li>
-    <li>AI Enabled Marketing in Action, Digital 360 (Oct–Nov 2026)</li>
-  </ul>
+  <div class="container">
+    <p class="section-label">Learning</p>
+    <h2>Certifications & Education</h2>
+    <ul class="cert-list">
+      <li>Google Analytics, Skillshop (Oct 2026)</li>
+      <li>Introduction to Generative AI, Google (Sep 2026)</li>
+      <li>AI-Powered Shopping Ads, Skillshop (Aug 2026)</li>
+      <li>Digital Marketing Certificate, Reliance Foundation Skilling Academy (Aug 2026)</li>
+      <li>AI Enabled Marketing in Action, Digital 360 (Oct–Nov 2026)</li>
+      <li>MBA, Digital Marketing, JSS Centre for Management Studies, Mysuru (Nov 2025 – Aug 2027)</li>
+      <li>B.Com, University of Mysore, CGPA 9.1/10 (Nov 2023 – May 2025)</li>
+    </ul>
+  </div>
 </section>
 
-<section id="education">
-  <h2>Education</h2>
-  <h3>MBA, Digital Marketing <span class="meta">| JSS Centre for Management Studies, Mysuru | Nov 2025 – Aug 2027</span></h3>
-  <h3>B.Com <span class="meta">| University of Mysore, CGPA 9.1/10 | Nov 2023 – May 2025</span></h3>
-  <p>Pre-University (12th): 88% | 10th Standard: 78%</p>
-</section>
-
-<section id="interests">
-  <h2>Interests</h2>
-  <p>Kannada cinema and industry analysis, rural entrepreneurship, fitness.</p>
+<section id="contact" class="contact">
+  <div class="container">
+    <p class="section-label">Contact</p>
+    <h2>Let's connect</h2>
+    <p>Open to entry-level digital marketing and B2B marketing roles.</p>
+    <a class="btn btn-primary" href="mailto:manojds215@gmail.com">Email me</a>
+    <a class="btn btn-outline" href="https://linkedin.com/in/manoj-ds-1a6405312">LinkedIn</a>
+    <a class="btn btn-outline" href="https://github.com/manojds213">GitHub</a>
+    <p style="margin-top: 18px;">+91 70192 16319 | Mysuru, Karnataka, India</p>
+  </div>
 </section>
 
 <footer>
-  <p>Manoj D S | Mysuru, Karnataka | <a href="mailto:manojds215@gmail.com">manojds215@gmail.com</a></p>
+  <p>© 2026 Manoj D S</p>
 </footer>
 
 </body>
